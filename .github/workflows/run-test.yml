@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 仮想ブランチにチェックアウト
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Javaのセットアップ
         uses: actions/setup-java@v5
